@@ -1,167 +1,35 @@
-<!-- JOHN DOE’S PAGE - https://github.com/cadars/john-doe/ -->
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    
-    <title>Site title</title>
-    <meta name="description" content="Site description">
-    
-    <!-- Recommended minimum -->
-    <meta property="og:title" content="Site title">
-    <meta property="og:description" content="Site description">
-    <meta property="og:image" content="img/site-image.jpg">
-    <meta name="twitter:card" content="summary_large_image">
-    
-    <!-- You could also inline the stylesheet -->
-    <link rel="stylesheet" href="style.css">
-    
-  </head>
-  <body>
-    
-    <header>
-      <h1>
-	<a href="#home">B C Eaton</a>
-      </h1>
-      <nav>
-        <a href="#about">About</a>
-	<!--   <a href="#news">News</a> -->
-        <a href="#photos">Maps</a>
-	<!-- <a href="#portfolio">Portfolio</a> -->
-
-      </nav>
-    </header>
-    
-    <main>
-      
-      <section id="home"> <!-- HOME -->
-        
-	      <p>Welcome to my portfolio.</p>
-        
-      </section>
-      
-      <section id="about"> <!-- ABOUT -->
-        
-        <p>Welcome to my page! I'm Beata, a GIS analyst and cartographer based in North Carolina, USA. My love for natural geography and exploring the world through mapmaking began from a young age as I would draw imaginary spaces I would encounter in my daydreams. Today I take joy in applying my cartography skills both in my professional and professional lives. You can check out my maps <a href="#photos">here</a>.</p>
-	<br>
-	<br>
-	<h1>Contact</h1>
-	<p> beata.catherine.eaton@gmail.com</p>
-        
-        <figure> 
-          <a href="#img-about">         
-            <img loading="lazy" alt="" src="//dummyimage.com/1200x600/ddd/bbb" width="1200" height="600">
-          </a>
-          <figcaption>Example of an image with a link to a larger version.</figcaption>
-        </figure>
-        
-      </section>
-      
-         <section id="news"> <!- NEWS -->
-        
-        <article>
-          <h2>Updates! <time datetime="2023-04-10">04.10.2023</time></h2>
-          <p> This part of the site is in construction, but feel free to check back here for any updates from me!<!-- <code>loading="lazy"</code> attribute, so they get loaded only when needed.<label for="lazy">1</label><input type="checkbox" id="lazy"><small>
-            
-	  You might be able to use it for <code>iframe</code> embeds too(?), but maybe just write a link to the Youtube video instead. -->
-            
-           </small></p>
-      <!--  </article>
-              
-        <article>
-          <h2><a href="https://example.com">Why Your Cat Bites You</a> <time datetime="2004-12-12">12.12.2004</time></h2>
-          <p>Honestly you don't want to know.</p>
-	</article> -->
-      
-   </section> 
-      
-      <section id="photos"> <!-- PHOTOS -->
-        
-        <p>An example of a photo gallery with a lightbox.</p>
-
-        <!-- You can use this grid of images in any page -->
-        
-        <div class="grid">
-          <a href="#img-01"><img loading="lazy" alt="" src="MapofMasssachusetts.png"></a>
-          <a href="#img-02"><img loading="lazy" alt="" src="COP_Gas_Services_Edit_22B_2.png"></a>
-          <a href="#img-03"><img loading="lazy" alt="" src="DBOCityParcels.png"></a>
-          <a href="#img-04"><img loading="lazy" alt="" src="//dummyimage.com/300x300/ddd/bbb"></a>
-          <a href="#img-05"><img loading="lazy" alt="" src="//dummyimage.com/400x300/ddd/bbb"></a>
-          <a href="#img-06"><img loading="lazy" alt="" src="//dummyimage.com/300x400/ddd/bbb"></a>
-          <a href="#img-07"><img loading="lazy" alt="" src="//dummyimage.com/300x300/ddd/bbb"></a>
-          <a href="#img-08"><img loading="lazy" alt="" src="//dummyimage.com/400x300/ddd/bbb"></a>
-          <a href="#img-09"><img loading="lazy" alt="" src="//dummyimage.com/300x400/ddd/bbb"></a>
-          <a href="#img-10"><img loading="lazy" alt="" src="//dummyimage.com/300x300/ddd/bbb"></a>
-          <a href="#img-11"><img loading="lazy" alt="" src="//dummyimage.com/400x300/ddd/bbb"></a>
-          <a href="#img-12"><img loading="lazy" alt="" src="//dummyimage.com/300x400/ddd/bbb"></a>
-          <a href="#img-13"><img loading="lazy" alt="" src="//dummyimage.com/300x300/ddd/bbb"></a>
-          <a href="#img-14"><img loading="lazy" alt="" src="//dummyimage.com/400x300/ddd/bbb"></a>
-          <a href="#img-15"><img loading="lazy" alt="" src="//dummyimage.com/300x400/ddd/bbb"></a>
-        </div>
-        
-      </section>
-      
-      <section id="portfolio"> <!-- PORTFOLIO -->
-
-        <div class="slides">
-          <figure><img loading="lazy" alt="" src="//DBOCityParcels.png/4000x3000/ddd/bbb"></figure>
-          <figure><img loading="lazy" alt="" src="//dummyimage.com/3000x4000/ddd/bbb"></figure>
-          <figure><img loading="lazy" alt="" src="//dummyimage.com/4000x3000/ddd/bbb"></figure>
-          <figure>
-            <p>You could also have text over here…</p>
-          </figure>
-          <figure>
-            <img loading="lazy" alt="" src="//dummyimage.com/1000x1000/ddd/bbb">
-            <figcaption>…or image captions</figcaption>
-          </figure>
-          <figure style="background:#fdcb39">
-            <img loading="lazy" alt="" src="//dummyimage.com/3000x4000/ddd/bbb">
-            <figcaption>add a solid background</figcaption>
-          </figure>
-          <figure class="cover">
-            <img loading="lazy" alt="" src="https://64.media.tumblr.com/7904066936b9324571738bbbeeb082e9/tumblr_myopxy8uJI1qz4vi0o1_1280.jpg">
-            <p style="color:#fff">or go full bleed</p>
-          </figure>
-        </div>
-
-      </section>
-        
-      <section id="another-page"> <!-- ANOTHER PAGE -->
-        
-        <p>This page is not referenced in the menu, yet it exists.</p>
-        <p><a href="#about">← back</a></p>
-        
-      </section>
-      
-    </main>
-    
-    <!-- ----------
-    LIGHTBOX IMAGES
-    ----------- -->
-
-    <!-- PHOTOS grid -->
-    
-    <a href="#photos" class="lightbox" id="img-01"><img loading="lazy" alt="" src="MapofMasssachusetts.png"></a>
-    <a href="#photos" class="lightbox" id="img-02"><img loading="lazy" alt="" src="COP_Gas_Services_Edit_22B_2.png"></a>
-    <a href="#photos" class="lightbox" id="img-03"><img loading="lazy" alt="" src="DBOCityParcels.png"></a>
-    <a href="#photos" class="lightbox" id="img-04"><img loading="lazy" alt="" src="//dummyimage.com/3000x3000/ddd/bbb"></a>
-    <a href="#photos" class="lightbox" id="img-05"><img loading="lazy" alt="" src="//dummyimage.com/4000x3000/ddd/bbb"></a>
-    <a href="#photos" class="lightbox" id="img-06"><img loading="lazy" alt="" src="//dummyimage.com/3000x4000/ddd/bbb"></a>
-    <a href="#photos" class="lightbox" id="img-07"><img loading="lazy" alt="" src="//dummyimage.com/3000x3000/ddd/bbb"></a>
-    <a href="#photos" class="lightbox" id="img-08"><img loading="lazy" alt="" src="//dummyimage.com/4000x3000/ddd/bbb"></a>
-    <a href="#photos" class="lightbox" id="img-09"><img loading="lazy" alt="" src="//dummyimage.com/3000x4000/ddd/bbb"></a>
-    <a href="#photos" class="lightbox" id="img-10"><img loading="lazy" alt="" src="//dummyimage.com/3000x3000/ddd/bbb"></a>
-    <a href="#photos" class="lightbox" id="img-11"><img loading="lazy" alt="" src="//dummyimage.com/4000x3000/ddd/bbb"></a>
-    <a href="#photos" class="lightbox" id="img-12"><img loading="lazy" alt="" src="//dummyimage.com/3000x4000/ddd/bbb"></a>
-    <a href="#photos" class="lightbox" id="img-13"><img loading="lazy" alt="" src="//dummyimage.com/3000x3000/ddd/bbb"></a>
-    <a href="#photos" class="lightbox" id="img-14"><img loading="lazy" alt="" src="//dummyimage.com/4000x3000/ddd/bbb"></a>
-    <a href="#photos" class="lightbox" id="img-15"><img loading="lazy" alt="" src="//dummyimage.com/3000x4000/ddd/bbb"></a>    
-    
-    <!-- Other images -->
-    
-    <a href="#about" class="lightbox" id="img-about"><img loading="lazy" alt="" src="//dummyimage.com/2400x1200/ddd/bbb"></a>
-    
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Beata Eaton, sailor and writer. Maritime operations, engineering, and field notes from classic schooners.">
+  <title>Beata Eaton</title>
+  <style>
+    :root { color-scheme: light; background: #fcfcfa; color: #222621; }
+    body { max-width: 38rem; margin: clamp(3rem, 10vw, 7rem) auto; padding: 0 1.5rem; font: 1.125rem/1.68 Georgia, serif; }
+    h1 { margin: 0 0 1.75rem; font-size: clamp(2.4rem, 7vw, 3.35rem); line-height: 1.08; font-weight: normal; }
+    p { margin: 0 0 1.1rem; }
+    nav { margin-top: 2rem; border-top: 1px solid #d3d7cf; padding-top: 1rem; }
+    ul { display: flex; flex-wrap: wrap; gap: .35rem 1.25rem; list-style: none; padding: 0; margin: 0; }
+    a { color: #285846; text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Beata Eaton</h1>
+    <p>Beata Eaton is an offshore yacht officer with experience leading crews, planning refits, and maintaining classic sailing yachts. Her technical work ranges from rigging and spar carpentry to municipal GIS, where she mapped stormwater, water, and sewer networks.</p>
+    <p>She is drawn to the practical knowledge that keeps old boats sailing and to the question of what’s worth learning by hand. On <a href="https://fireovermountain.substack.com/">fire over mountain</a>, she publishes essays on navigation, dispatches from sea, field notes from schooner refits, and the occasional book review.</p>
+    <p>Beata earned a B.S. in Agricultural and Environmental Engineering Technology from North Carolina State University. At NC State, she cofounded the Artificial Intelligence Club and sailed on the university’s team, competing in the South Atlantic Intercollegiate Sailing Association (SAISA).</p>
+    <nav aria-label="Writing and profiles">
+      <ul>
+        <li><a href="https://fireovermountain.substack.com/">Substack</a></li>
+        <li><a href="https://www.linkedin.com/in/beataceaton/">LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/beataeaton/">Instagram</a></li>
+        <li><a href="cv.html">CV</a></li>
+      </ul>
+    </nav>
+  </main>
+</body>
 </html>
