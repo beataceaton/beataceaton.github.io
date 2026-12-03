@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>New tab</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <main>
+    <div class="masthead">
+      <div class="mastcopy"><p class="eyebrow"><time id="today"></time></p><h1 id="title">New tab<span class="moon" aria-hidden="true"></span></h1></div>
+      <form class="search" action="https://www.google.com/search" method="get" role="search">
+        <input type="search" name="q" id="search" aria-label="Search the web" placeholder="Search the web" required>
+        <button type="submit">Search</button>
+      </form>
+      <button id="settings" class="settings" type="button" aria-label="Shortcut settings" title="Shortcut settings">⚙</button>
+    </div>
+    <div class="layout">
+      <div class="content">
+        <section id="home" class="panel" aria-label="Home">
+          <div class="groups">
+            <section><h2>Daily</h2>
+              <a class="bookmark" href="https://www.linkedin.com/"><span class="mark" aria-hidden="true">in</span>LinkedIn</a>
+              <a class="bookmark" href="https://www.tumblr.com/"><span class="mark" aria-hidden="true">t</span>Tumblr</a>
+              <a class="bookmark" href="https://www.youtube.com/"><span class="mark" aria-hidden="true">▶</span>YouTube</a>
+              <a class="bookmark" href="https://www.goodreads.com/"><span class="mark" aria-hidden="true">g</span>Goodreads</a>
+            </section>
+            <section><h2>Study &amp; tech</h2>
+              <a class="bookmark" id="course-link" href="https://beataceaton.github.io/ai-research-foundations/"><span class="mark" aria-hidden="true">✳</span>AI Course</a>
+              <a class="bookmark" href="https://news.ycombinator.com/"><span class="mark" aria-hidden="true">Y</span>Hacker News</a>
+              <a class="bookmark" href="https://www.quantamagazine.org/"><span class="mark" aria-hidden="true">Q</span>Quanta Magazine</a>
+            </section>
+          </div>
+        </section>
+        <section id="people" class="panel" aria-labelledby="people-heading">
+          <h2 id="people-heading">People</h2>
+          <a class="bookmark person" href="https://nirvana.moe/"><span class="mark" aria-hidden="true">✦</span><span>Prudence Primrose <small>nirvana.moe</small></span></a>
+        </section>
+        <section id="reading" class="panel" aria-labelledby="reading-heading">
+          <h2 id="reading-heading">Currently reading</h2>
+          <article class="bookmark book"><div><h3>The Ego and Its Own</h3><small>Max Stirner</small></div></article>
+        </section>
+      </div>
+      <figure class="mood" aria-label="Daily photos">
+        <div class="photos">
+          <a href="https://unsplash.com/photos/a-sailboat-in-the-middle-of-the-ocean-on-a-foggy-day-pouxq3_dfng" aria-label="Sailboat photograph by Rafael Garcin"><img class="sea" src="sea.jpg" alt="A sailboat fading into sea fog"></a>
+          <a href="https://unsplash.com/photos/books-on-bookcase-K2Rrug-aWAg" aria-label="Library photograph by Eléonore Bommart"><img class="books" src="books.jpg" alt="Antique books in a dim library"></a>
+        </div>
+        <figcaption><span>Daily photos</span><a href="https://www.pinterest.com/ASPERGILLOSIS98/_pins/">Pinterest</a></figcaption>
+      </figure>
+    </div>
+  </main>
+</div>
+<dialog id="preferences">
+  <form id="preferences-form">
+    <h2>Shortcut settings</h2>
+    <label for="course">AI course URL</label>
+    <input id="course" type="url" placeholder="https://…">
+    <p class="hint">Your course shortcut is saved in this browser.</p>
+    <p id="settings-error" role="alert"></p>
+    <div class="actions"><button type="button" id="cancel">Cancel</button><button type="submit">Save</button></div>
+  </form>
+</dialog>
+</body>
+</html>
